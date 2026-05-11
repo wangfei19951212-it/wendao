@@ -1,0 +1,13 @@
+{
+  "name": "wendao",
+  "private": true,
+  "scripts": {
+    "dev:server": "pnpm --filter server dev",
+    "dev:web": "pnpm --filter web dev",
+    "build": "pnpm --filter shared build && pnpm --filter server build && pnpm --filter web build",
+    "test": "pnpm --filter server test && pnpm --filter web test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
